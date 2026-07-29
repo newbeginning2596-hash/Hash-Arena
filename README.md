@@ -1,1 +1,1 @@
-# Hash-Arena
+this is a game about mining simulated bitcoin blocks # Hash-Arena
